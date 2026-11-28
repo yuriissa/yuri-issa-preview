@@ -8,7 +8,9 @@
     production: "https://yuri-issa-admin.yuri-issa37.workers.dev",
     preview: "https://feature-admin-post-management-verified-yuri-issa-admin.yuri-issa37.workers.dev"
   };
-  const isPreview = new URLSearchParams(location.search).get("preview") === "1";
+  // This repository is an isolated preview site: always read from the Preview Worker.
+  // Do not depend on a query parameter that can disappear during navigation.
+  const isPreview = true;
   const API_BASE = isPreview ? API_BASES.preview : API_BASES.production;
   const pageName = location.pathname.split("/").pop() || "index.html";
   const page = pageName === "projects.html" ? "projects"
