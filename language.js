@@ -1,7 +1,7 @@
 /* Yuri Issa bilingual text layer — preserves the original layout. */
 (function(){
   const path = location.pathname.split("/").pop() || "index.html";
-  const page = path === "projects.html" ? "projects" : path === "designs.html" ? "designs" : path === "articles.html" ? "articles" : "index";
+  const page = path === "projects.html" ? "projectsHub" : path === "work.html" ? "projects" : path === "designs.html" ? "designs" : path === "articles.html" ? "articles" : "index";
   const navArabic = ["الرئيسية","المشاريع","الأرشيف","المعرض","تواصل"];
   const translations = {
     index: {
@@ -51,10 +51,24 @@
       ".contact-links .contact-link:nth-child(3)":"تيليغرام",
       ".contact-links .contact-link:nth-child(4)":"وي تشات"
     },
+    projectsHub: {
+      ".page-intro .kicker":"02 / المشاريع",
+      ".page-intro h1":"المشاريع والإبداعات",
+      ".page-intro p":"استكشف المجموعات المختلفة التي تضم أعمالي وأفكاري.",
+      ".page-content .info-card:nth-child(1) h3":"مشاريعي الشخصية",
+      ".page-content .info-card:nth-child(1) p":"مجموعة من المشاريع الشخصية والأعمال الإبداعية.",
+      ".page-content .info-card:nth-child(1) a":"عرض المشاريع ↗",
+      ".page-content .info-card:nth-child(2) h3":"تصميماتي",
+      ".page-content .info-card:nth-child(2) p":"إبداعات بصرية وتصاميم وأفكار فنية.",
+      ".page-content .info-card:nth-child(2) a":"عرض التصاميم ↗",
+      ".page-content .info-card:nth-child(3) h3":"مقالات ورؤى",
+      ".page-content .info-card:nth-child(3) p":"أفكار ومعارف وآراء تستحق المشاركة.",
+      ".page-content .info-card:nth-child(3) a":"عرض المقالات ↗"
+    },
     projects: {
       ".page-intro .kicker":"02 / المشاريع",
       ".page-intro h1":"مشاريعي الشخصية",
-      ".page-intro p":"مجموعة من المشاريع الرقمية والأدوات العملية والتجارب الإبداعية.",
+      ".page-intro p":"مجموعة من المشاريع الشخصية والأعمال الإبداعية.",
       ".page-content .info-card h3":"WorkTime",
       ".page-content .info-card p":"مشروع لتسجيل ساعات العمل والساعات الإضافية، صُمم لتسهيل إدارة سجلات الوقت.",
       ".page-content .info-card a":"عرض المشروع",
