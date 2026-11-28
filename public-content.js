@@ -13,7 +13,7 @@
   const isPreview = true;
   const API_BASE = isPreview ? API_BASES.preview : API_BASES.production;
   const pageName = location.pathname.split("/").pop() || "index.html";
-  const page = pageName === "projects.html" ? "projects"
+  const page = pageName === "work.html" ? "projects"
     : pageName === "articles.html" ? "articles"
     : pageName === "designs.html" ? "gallery" : "index";
   const root = document.querySelector(".page-content");
@@ -113,7 +113,7 @@
     const date = dateText(post.published_at);
     if (date) card.append(el("p", "public-post-date", date));
     const link = el("a", "page-link", t("read"));
-    link.href = (type === "project" ? "projects.html" : "articles.html") + "?post=" + encodeURIComponent(post.id) + (isPreview ? "&preview=1" : "");
+    link.href = (type === "project" ? "work.html" : "articles.html") + "?post=" + encodeURIComponent(post.id) + (isPreview ? "&preview=1" : "");
     card.append(link);
     return card;
   }
