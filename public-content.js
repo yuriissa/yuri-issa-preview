@@ -121,7 +121,7 @@
     container.replaceChildren();
     const article = el("article", "public-post-detail");
     const back = el("a", "page-link public-back-link", "← " + t("back"));
-    back.href = (type === "project" ? "projects.html" : "articles.html") + (new URLSearchParams(location.search).get("preview") === "1" ? "?preview=1" : "");
+    back.href = (type === "project" ? "work.html" : "articles.html") + (new URLSearchParams(location.search).get("preview") === "1" ? "?preview=1" : "");
     article.append(back);
     article.append(el("div", "public-post-type", type === "project" ? t("project") : t("article")));
     article.append(el("h2", "public-detail-title", post.title || ""));
